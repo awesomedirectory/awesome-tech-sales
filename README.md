@@ -39,6 +39,7 @@ This list focuses on the unique challenges of selling to a technical audience â€
 * [6sense](https://6sense.com) - Predictive ABM with intent for tech accounts.
 * [Demandbase](https://www.demandbase.com) - Account-based experience platform.
 * [RollWorks](https://www.rollworks.com) - ABM ad platform from NextRoll.
+* [Firmable GTM Skills](https://github.com/Firmable/gtm-skills) - 22 GTM skills for the Firmable MCP, including account briefs and lookalike account lists.
 * [Mutiny](https://www.mutinyhq.com) - Personalized landing pages for ABM campaigns.
 
 ## Demo & Product-Led Sales
