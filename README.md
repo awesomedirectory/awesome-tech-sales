@@ -21,6 +21,7 @@ This list focuses on the unique challenges of selling to a technical audience �
 
 * **[CTORank](https://ctorank.com)** - 425,000+ tech-leader contacts with work emails — CTOs, VPs of Engineering, and CIOs — searchable by company, industry, and location.
 * [Apollo.io](https://apollo.io) - General B2B database with strong engineering-title coverage.
+* [Leadsets](https://www.leadsets.ai) - B2B contact and company data API and remote MCP server for AI agents, with people and company search, enrichment and email verification.
 * [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Filter by tech-leadership titles and company tech stack.
 * [Cognism](https://cognism.com) - GDPR-compliant contact database with mobile coverage.
 
